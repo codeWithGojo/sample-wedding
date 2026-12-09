@@ -32,8 +32,8 @@ export const weddingConfig = {
     locality: 'Ughelli, Delta State',
   },
   rsvp: {
-    phones: ['0706 800 7835', '0708 904 5705'],
-    href: 'https://wa.me/2347068007835?text=' + encodeURIComponent(`Hello, I would like to RSVP for ${names.together}’s traditional marriage on 12 December 2026.`),
+    phones: ['0912 797 1199', '0708 904 5705'],
+    href: 'https://wa.me/2349127971199?text=' + encodeURIComponent(`Hello, I would like to RSVP for ${names.together}’s traditional marriage on 12 December 2026.`),
   },
   colours: 'Burgundy, Peach, Champagne Gold & Ivory',
   siteUrl: 'https://sample-wedding-mu.vercel.app',
